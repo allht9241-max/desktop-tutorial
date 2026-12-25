@@ -1,0 +1,37 @@
+/* الألوان: أساسي، وردي للتمييز، وخلفية */
+:root { --main:#0f6e73; --accent:#b83d56; --bg:#f5fafa; --card:#fff; --text:#173234; }
+body.dark { --main:#6fd0d0; --accent:#f08a9c; --bg:#102022; --card:#1a2f32; --text:#eaf5f5; }
+* { box-sizing:border-box; }
+body { margin:0; font-family:'Tajawal',sans-serif; background:var(--bg); color:var(--text); line-height:1.8; }
+h1,h2,h3,.logo { font-family:'El Messiri',serif; color:var(--main); line-height:1.4; }
+a { color:var(--main); }
+img { max-width:100%; height:auto; border-radius:12px; }
+header { display:flex; flex-wrap:wrap; align-items:center; gap:1rem; padding:1rem 5%; background:var(--card); }
+.logo { font-size:1.6rem; text-decoration:none; margin-inline-end:auto; }
+nav { display:flex; flex-wrap:wrap; gap:1rem; }
+nav a { text-decoration:none; }
+nav a.active { color:var(--accent); border-bottom:3px solid var(--accent); }
+main { max-width:1100px; margin:auto; padding:1rem 5%; }
+section { margin-block:2rem; }
+.hero { display:grid; grid-template-columns:1fr 1fr; gap:2rem; align-items:center; }
+.hero h1 { font-size:2.6rem; margin:0; }
+.grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:1.5rem; }
+article { background:var(--card); padding:1rem; border-radius:12px; border-top:4px solid var(--main); }
+[hidden] { display:none !important; }
+button,input,select { font:inherit; padding:.5rem .8rem; border:1px solid var(--main); border-radius:8px; background:var(--card); color:var(--text); }
+button { cursor:pointer; }
+.btn { display:inline-block; background:var(--accent); color:var(--bg); border:0; border-radius:8px; padding:.6rem 1.4rem; text-decoration:none; }
+.filters { display:flex; flex-wrap:wrap; gap:1rem; margin-bottom:1.5rem; }
+.faq button { width:100%; text-align:start; margin-top:.5rem; }
+form { display:flex; flex-direction:column; gap:.3rem; max-width:450px; }
+.error { color:var(--accent); min-height:1.2em; }
+footer { text-align:center; padding:1.5rem 5%; background:var(--card); }
+footer nav { justify-content:center; }
+#menuBtn { display:none; }
+@media (max-width:768px) {
+  #menuBtn { display:inline-block; }
+  #nav { display:none; width:100%; flex-direction:column; order:1; }
+  #nav.open { display:flex; }
+  .hero { grid-template-columns:1fr; }
+  .hero h1 { font-size:2rem; }
+}

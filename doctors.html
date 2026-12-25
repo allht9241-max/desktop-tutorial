@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>أطباؤنا | عيادة الشيماء</title>
+  <meta name="description" content="تعرف على أطباء عيادة الشيماء وتخصصاتهم ومواعيدهم.">
+  <link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@700&family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html">عيادة الشيماء</a>
+    <button id="menuBtn" aria-expanded="false">القائمة</button>
+    <nav id="nav"><a href="index.html">الرئيسية</a><a href="doctors.html" class="active" aria-current="page">الأطباء</a><a href="services.html">الخدمات</a><a href="appointment.html">حجز موعد</a><a href="contact.html">تواصل معنا</a></nav>
+    <button id="themeBtn">الوضع الليلي</button>
+  </header>
+  <main>
+    <section>
+      <h1>أطباؤنا</h1>
+      <div class="filters">
+        <label>ابحث باسم الطبيب <input id="search" type="search"></label>
+        <label>التخصص <select id="spec"><option value="all">الكل</option><option value="ortho">تقويم</option><option value="kids">أطفال</option><option value="surgery">جراحة</option></select></label>
+      </div>
+      <div class="grid">
+        <article class="doctor" data-spec="ortho">
+          <img src="احمد سمير.jpg" alt="صورة رمزية لـ د. أحمد سمير" width="600" height="450" loading="lazy">
+          <h2>د. أحمد سمير</h2><p>تقويم الأسنان</p><p>أيام العيادة: السبت والاثنين</p>
+        </article>
+        <article class="doctor" data-spec="kids">
+          <img src="منى خالد.jpg" alt="صورة رمزية لـ د. منى خالد" width="600" height="450" loading="lazy">
+          <h2>د. منى خالد</h2><p>أسنان الأطفال</p><p>أيام العيادة: الأحد والأربعاء</p>
+        </article>
+        <article class="doctor" data-spec="surgery">
+          <img src="كريم عادل.jpg" alt="صورة رمزية لـ د. كريم عادل" width="600" height="450" loading="lazy">
+          <h2>د. كريم عادل</h2><p>جراحة وزراعة</p><p>أيام العيادة: الثلاثاء والخميس</p>
+        </article>
+      </div>
+      <p id="empty" hidden>مفيش طبيب بالاسم ده، جرّب اسم أو تخصص تاني.</p>
+    </section>
+  </main>
+  <footer>
+    <nav><a href="index.html">الرئيسية</a><a href="doctors.html" class="active" aria-current="page">الأطباء</a><a href="services.html">الخدمات</a><a href="appointment.html">حجز موعد</a><a href="contact.html">تواصل معنا</a></nav>
+    <p>عيادة الشيماء لطب الأسنان (مشروع تعليمي)</p>
+  </footer>
+  <script src="main.js"></script>
+</body>
+</html>

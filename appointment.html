@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>حجز موعد | عيادة الشيماء</title>
+  <meta name="description" content="احجز موعدك في عيادة الشيماء لطب الأسنان.">
+  <link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@700&family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html">عيادة الشيماء</a>
+    <button id="menuBtn" aria-expanded="false">القائمة</button>
+    <nav id="nav"><a href="index.html">الرئيسية</a><a href="doctors.html">الأطباء</a><a href="services.html">الخدمات</a><a href="appointment.html" class="active" aria-current="page">حجز موعد</a><a href="contact.html">تواصل معنا</a></nav>
+    <button id="themeBtn">الوضع الليلي</button>
+  </header>
+  <main>
+    <section>
+      <h1>حجز موعد</h1>
+      <form id="form" novalidate>
+        <label for="name">الاسم</label>
+        <input id="name">
+        <small id="nameError" class="error"></small>
+        <label for="email">البريد الإلكتروني</label>
+        <input id="email" type="email" dir="ltr">
+        <small id="emailError" class="error"></small>
+        <label for="phone">رقم الموبايل</label>
+        <input id="phone" type="tel" dir="ltr">
+        <small id="phoneError" class="error"></small>
+        <label for="doctor">الطبيب</label>
+        <select id="doctor"><option value="">اختار الطبيب</option><option>د. أحمد سمير</option><option>د. منى خالد</option><option>د. كريم عادل</option></select>
+        <small id="doctorError" class="error"></small>
+        <label for="date">التاريخ</label>
+        <input id="date" type="date">
+        <small id="dateError" class="error"></small>
+        <button class="btn">احجز الموعد</button>
+        <p id="success" role="status"></p>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <nav><a href="index.html">الرئيسية</a><a href="doctors.html">الأطباء</a><a href="services.html">الخدمات</a><a href="appointment.html" class="active" aria-current="page">حجز موعد</a><a href="contact.html">تواصل معنا</a></nav>
+    <p>عيادة الشيماء لطب الأسنان (مشروع تعليمي)</p>
+  </footer>
+  <script src="main.js"></script>
+</body>
+</html>
